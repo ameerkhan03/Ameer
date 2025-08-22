@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teams Transcript Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-container">
+        <h1>Teams Transcript Chatbot</h1>
+        <div id="controls">
+            <button id="process-transcripts-btn">Process Transcripts</button>
+            <p id="status-message"></p>
+        </div>
+        <div id="chat-window">
+            <div id="chat-messages">
+                <div class="message bot-message">
+                    Hello! Process the transcripts, then ask me anything about them.
+                </div>
+            </div>
+        </div>
+        <form id="chat-form">
+            <input type="text" id="message-input" placeholder="Ask a question..." autocomplete="off">
+            <button type="submit">Send</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

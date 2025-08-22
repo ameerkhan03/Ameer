@@ -1,0 +1,6 @@
+Flask
+Flask-Cors
+sentence-transformers
+faiss-cpu
+numpy
+webvtt-py
