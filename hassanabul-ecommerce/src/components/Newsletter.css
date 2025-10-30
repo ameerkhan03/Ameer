@@ -1,0 +1,53 @@
+/* asset-management-app/src/components/Newsletter.css */
+.newsletter {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.newsletter-content {
+  background: linear-gradient(45deg, rgba(255, 215, 0, 0.1), rgba(255, 255, 255, 0.05));
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  border-radius: 10px;
+  padding: 3rem;
+  backdrop-filter: blur(5px);
+}
+
+.newsletter-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.newsletter-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.newsletter-form input {
+  padding: 0.8rem 1.2rem;
+  border-radius: 20px 0 0 20px;
+  border: 1px solid rgba(255, 215, 0, 0.5);
+  background: rgba(255, 255, 255, 0.1);
+  color: #f5f5f5;
+  width: 300px;
+}
+
+.newsletter-form button {
+  padding: 0.8rem 1.2rem;
+  border-radius: 0 20px 20px 0;
+  border: 1px solid #ffd700;
+  background-color: #ffd700;
+  color: #1a1a1a;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+.newsletter-form button:hover {
+  box-shadow: 0 0 20px rgba(255, 215, 0, 1);
+}
